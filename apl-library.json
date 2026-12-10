@@ -3,7 +3,7 @@
  "package": "luqum",
  "version": "1.0.0",
  "title": "مكتبة luqum للغة APL",
- "description": "مكتبة luqum للغة APL. كلمات عربية للغة APL تلف حزمة luqum.",
+ "description": "تحليل استعلامات Lucene وتوليد استعلامات Elasticsearch بأسماء عربية: إضافة البدايات والنهايات.",
  "entry": "luqum_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
